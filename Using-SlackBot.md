@@ -40,8 +40,8 @@ $slackMessage
 
 | Method | Required | @var | @return | Description |
 |---|:---:|:---:|:---:|---|
-| setIcon | string |  | Set url of custom icon for Bot in Slack. Accept _*.jpg_, _*.png_ with size 48x48 px |
-|   | √ |   |   |
+| setIcon | - | string |  | Set url of custom icon for Bot in Slack. Accept _*.jpg_, _*.png_ with size 48x48 px. If not set, will get from options |
+|   | ✔ |   |   |
 |   |   |   |   |
 |   |   |   |   |
 |   |   |   |   |
