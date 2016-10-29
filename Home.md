@@ -1,3 +1,5 @@
+![SlackBot banner](http://cdn.wow-apps.pro/slackbot/slackbot-banner.jpg)
+
 # Documentation
 
 1. [Installation](https://github.com/wow-apps/symfony-slack-bot/wiki/1.-Installation)
