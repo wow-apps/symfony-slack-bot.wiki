@@ -1,0 +1,2 @@
+1. [Create message](https://github.com/wow-apps/symfony-slack-bot/wiki/2.-Using-SlackBot#create-message)
+2. [Send message](https://github.com/wow-apps/symfony-slack-bot/wiki/2.-Using-SlackBot#send-message)
