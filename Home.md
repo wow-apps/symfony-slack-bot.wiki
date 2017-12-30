@@ -1,4 +1,4 @@
-![SlackBot banner](http://cdn.wow-apps.pro/slackbot/slackbot-banner.jpg)
+![SlackBot banner](http://cdn.wow-apps.pro/slackbot/symfony-slack-bot-banner-v2.png)
 
 # Documentation
 
